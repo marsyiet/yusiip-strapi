@@ -24,6 +24,19 @@
       },
       "required": true
     },
+    "cover": {
+      "type": "media",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      },
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
     "slug": {
       "type": "uid",
       "pluginOptions": {
